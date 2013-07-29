@@ -1,3 +1,3 @@
 Markdown Post
- - [Markdown File Header]
- - [Description or Excerpt]
+ - [[Markdown File Header]]
+ - [[Description or Excerpt]]
