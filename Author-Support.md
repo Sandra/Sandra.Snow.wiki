@@ -32,7 +32,7 @@ A guest author is someone who may write once, or possibly often, but is specifie
 To define a guest author simply add the same author/email properties in the post header.
 
 An example post header would look like:
-
+```
 ---
 author: Andreas Håkansson
 email: andreas@example.com
@@ -40,5 +40,5 @@ layout: post
 category: Azure
 title: Setting up a ServiceStack Service
 ---
-
+```
 A guest author will always override a global setting author.
