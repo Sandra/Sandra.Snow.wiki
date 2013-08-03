@@ -1,4 +1,4 @@
-Snow supports the idea of Authors, you can have a single site-wide author, and quest authors.
+Snow supports the idea of Authors, you can have a single site-wide author, and guest authors.
 
 ## Site-wide Author
 
