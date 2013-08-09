@@ -1,5 +1,5 @@
 Snow supports the idea of a `series`, a collection of post. This works by defining a series in the header of the markdown file.
-
+```
 ---
 series:
     id: 098765
@@ -8,7 +8,7 @@ series:
     part: All about Snow Part 2
     part: All about Snow Part 3
 ---
-
+```
 ## id
 
 This is the id of the series, used to identify a group of series. If you have a 3 part series, this is used to identify all 3 parts and group them together. 
