@@ -6,4 +6,5 @@
  - [[Author Support]]
 
 - **Extras**
- - [[Gravatar-Support]]
+ - [[Gravatar Support]]
+ - [[Disqus Support]]
