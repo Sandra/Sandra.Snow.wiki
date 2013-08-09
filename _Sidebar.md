@@ -1,14 +1,14 @@
-- **Markdown Post**
+### Markdown Post
  - [[Markdown File Header]]
-  * [[Layout]]
-  * [[Categories]]
-  * [[Title]]
-  * [[Series]]
+  - [[Layout]]
+  - [[Categories]]
+  - [[Title]]
+  - [[Series]]
  - [[Description or Excerpt]]
 
-- **Settings**
+### Settings
  - [[Author Support]]
 
-- **Extras**
+### Extras
  - [[Gravatar Support]]
  - [[Disqus Support]]
