@@ -1,9 +1,9 @@
 - **Markdown Post**
  - [[Markdown File Header]]
-   - [[Layout]]
-   - [[Categories]]
-   - [[Title]]
-   - [[Series]]
+  - [[Layout]]
+  - [[Categories]]
+  - [[Title]]
+  - [[Series]]
  - [[Description or Excerpt]]
 
 - **Settings**
