@@ -14,13 +14,13 @@ series:
 
 Series can be rendered using the HtmlHelper Extension Method:
 
-```csharp
+```
 @Html.RenderSeries()
 ```
 
 If you want to render the series on the index/snippet pages also, you can call the same method passing in the current post you're iterating over:
 
-```csharp
+```
 @foreach(var postPaged in Model.PostsPaged) {
    ...
    @Html.RenderSeries(postPaged)
