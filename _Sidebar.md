@@ -6,6 +6,16 @@
   - [[Series]]
  - [[Description or Excerpt]]
 
+### Snow.config
+ - [[Snow Config File]]
+  - [[Site Url]]
+  - [[Posts]]
+  - [[Layouts]]
+  - [[Output]]
+  - [[Url Format]]
+  - [[Copy Directories]]
+  - [[Process Static Files]]
+
 ### Settings
  - [[Author Support]]
 
