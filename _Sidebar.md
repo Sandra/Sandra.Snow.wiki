@@ -22,6 +22,7 @@
 
 ### Settings
  - [[Author Support]]
+ - [[Series Support|Series]]
 
 ### Extras
  - [[Gravatar Support]]
