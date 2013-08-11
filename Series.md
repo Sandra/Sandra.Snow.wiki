@@ -9,6 +9,25 @@ series:
     part: All about Snow Part 3
 ---
 ```
+
+## Great, how do I render my series!
+
+Series can be rendered using the HtmlHelper Extension Method:
+
+```csharp
+@Html.RenderSeries()
+```
+
+If you want to render the series on the index/snippet pages also, you can call the same method passing in the current post you're iterating over:
+
+```csharp
+@foreach(var postPaged in Model.PostsPaged) {
+   ...
+   @Html.RenderSeries(postPaged)
+   ...
+}
+```
+
 ## name
 
 This is the name of the series, used to identify and group many posts into a `series`. If you have a 3 part series, this is used to identify all 3 parts and group them together. 
