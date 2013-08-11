@@ -36,7 +36,7 @@ This could be a number, a string. So long as its unique per series.
 
 ## current
 
-Using the example above, current identifies current post in the series. The value should be the index value, with the index starting at 1. (**This is NOT a 0 based index**)
+Using the example above, current identifies current post in the series. The value should be the index value, with the index starting at 1. _**(This is NOT a 0 based index)**_
 
 e.g
 ```
@@ -87,7 +87,7 @@ e.g
 </ul>
 ```
 
-(real example taken from <http://www.philliphaydon.com/2013/07/setting-up-a-nancyfx-website/>
+_(real example taken from <http://www.philliphaydon.com/2013/07/setting-up-a-nancyfx-website/>_
 
 If you are on the current post, the post will not be shown as a link. 
 
