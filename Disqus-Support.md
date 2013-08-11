@@ -1,6 +1,6 @@
 Snow has a Disqus extension method to help you with adding comments to your website.
 
-First up you need to ensure your `.config` file contains a `siteUrl` without the leading forward slash.
+First up you need to ensure your `.config` file contains a `siteUrl`
 
 ```json
 {
