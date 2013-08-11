@@ -4,6 +4,8 @@
   - [[Categories]]
   - [[Title]]
   - [[Series]]
+  - [[Author|Author Support]]
+  - [[Email|Author Support]]
  - [[Description or Excerpt]]
 
 ### Snow.config
@@ -15,6 +17,8 @@
   - [[Url Format]]
   - [[Copy Directories]]
   - [[Process Static Files]]
+  - [[Author|Author Support]]
+  - [[Email|Author Support]]
 
 ### Settings
  - [[Author Support]]
