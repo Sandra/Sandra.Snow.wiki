@@ -10,7 +10,7 @@ layout: post
 category: Azure
 title: Setting up Mono on nginx
 series:
-    id: azure-nginx
+    name: azure-nginx
     index: 3
     part: Part 3 - Setting up Mono on nginx
 ---
@@ -20,9 +20,9 @@ series:
 
 Currently this is the list of available properties:
 
- 1. [[Layout]]
+ 1. [[Title]] _**(required)**_
+ 1. [[Layout]] _**(required)**_
  1. [[Category / Categories|Category]]
- 1. [[Title]]
  1. [[Series]]
  1. [[Author|Author Support]]
  1. [[Email|Author Support]]
