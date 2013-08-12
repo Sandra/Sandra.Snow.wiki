@@ -8,6 +8,8 @@ First up you need to ensure your `.config` file contains a `siteUrl`
 }
 ```
 
+The Site Url is used to create the Disqus Id. This means if your site is using a domain with and without `www`, the id will be the same and comments will be shared between both.
+
 If you sign up to <http://www.disqus.com>, and navigate to the dashboard after setting up your site:
 
 ![](images/disqus-dashboard.png)
