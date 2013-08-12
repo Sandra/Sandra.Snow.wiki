@@ -13,9 +13,10 @@ or
 These are identical, regardless if you have a single or multiple categories, you will be given a collection of categories to render.
 
 e.g
-
+```
 ---
 layout: post
 title: My first blog post!!!
 categories: General, Rant
 ---
+```
