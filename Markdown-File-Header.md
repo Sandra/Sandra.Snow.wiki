@@ -20,7 +20,9 @@ series:
 
 Currently this is the list of available properties:
 
- 1. layout
- 2. category / categories
- 3. title
-
+ 1. [[Layout]]
+ 1. [[Category / Categories|Category]]
+ 1. [[Title]]
+ 1. [[Series]]
+ 1. [[Author|Author Support]]
+ 1. [[Email|Author Support]]
