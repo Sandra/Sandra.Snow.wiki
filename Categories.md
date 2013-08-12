@@ -2,13 +2,21 @@ Categories can be defined using the property name as singular or plural, it allo
 
 Categories are separated by a comma `,`
 
-```Category: General```
-```Category: General, Rant```
+```
+Category: General
+```
+```
+Category: General, Rant
+```
 
 or
 
-```Categories: General```
-```Categories: General, Rant```
+```
+Categories: General
+```
+```
+Categories: General, Rant
+```
 
 These are identical, regardless if you have a single or multiple categories, you will be given a collection of categories to render.
 
