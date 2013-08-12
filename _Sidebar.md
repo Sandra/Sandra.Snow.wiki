@@ -1,8 +1,8 @@
 ### Markdown Post
  - [[Markdown File Header]]
+  - [[Title]]
   - [[Layout]]
   - [[Categories]]
-  - [[Title]]
   - [[Series]]
   - [[Author|Author Support]]
   - [[Email|Author Support]]
