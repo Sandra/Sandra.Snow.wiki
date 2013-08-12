@@ -22,7 +22,7 @@ Currently this is the list of available properties:
 
  1. [[Title]] _(required)_
  1. [[Layout]] _(required)_
- 1. [[Category / Categories|Category]]
+ 1. [[Category / Categories|Categories]]
  1. [[Series]]
  1. [[Author|Author Support]]
  1. [[Email|Author Support]]
