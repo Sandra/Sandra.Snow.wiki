@@ -1,6 +1,6 @@
 Welcome to the Sandra.Snow wiki!
 
-Please use the Sidebar to get started and take a look at the SnowSite directory as a guide on how to setup your blog.
+Please use the Sidebar to get started and take a look at the SnowSite directory in the repo as a guide on how to setup your blog.
 
 
 
