@@ -21,6 +21,7 @@
   - [[Email|Author Support]]
   - [[RSS]]
   - [[Sitemap]]
+  - [[Blog Title]]
 
 ### Settings
  - [[Author Support]]
