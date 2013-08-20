@@ -20,6 +20,7 @@
   - [[Author|Author Support]]
   - [[Email|Author Support]]
   - [[RSS]]
+  - [[Sitemap]]
 
 ### Settings
  - [[Author Support]]
