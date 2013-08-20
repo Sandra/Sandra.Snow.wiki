@@ -27,3 +27,4 @@
 ### Extras
  - [[Gravatar Support]]
  - [[Disqus Support]]
+ - [[Google Analytics Support]]
