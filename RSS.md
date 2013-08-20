@@ -1,4 +1,3 @@
-#RSS
 
 Snow will generate an RSS feed for the last 10 posts on your blog.
 

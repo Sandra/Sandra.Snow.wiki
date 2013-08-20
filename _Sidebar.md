@@ -19,6 +19,7 @@
   - [[Process Static Files]]
   - [[Author|Author Support]]
   - [[Email|Author Support]]
+  - [[RSS]]
 
 ### Settings
  - [[Author Support]]
