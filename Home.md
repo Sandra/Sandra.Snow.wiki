@@ -7,3 +7,4 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 ## Blogs using Sandra.Snow
 
 [philliphaydon.com](http://www.philliphaydon.com)
+[blog.jonathanchannon.com](http://blog.jonathanchannon.com/)
