@@ -9,3 +9,4 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - [philliphaydon.com](http://www.philliphaydon.com)
  - [blog.jonathanchannon.com](http://blog.jonathanchannon.com/)
  - [thecodejunkie.com](http://thecodejunkie.com/)
+ - [blog.owenrumney.co.uk](http://blog.owenrumney.co.uk/)
