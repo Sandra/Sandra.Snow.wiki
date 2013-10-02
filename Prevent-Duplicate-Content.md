@@ -13,7 +13,10 @@ To prevent Google or other search engines from thinking of them as two different
 
 This would output a URL like:
 
-`<link rel="canonical" href="http://www.philliphaydon.com/2013/09/instant-nancy-web-development-book-review/" />`
+```html
+<link rel="canonical" 
+      href="http://www.philliphaydon.com/2013/09/instant-nancy-web-development-book-review/" />
+```
 
 This will mean the `index.html` and the default document url will be treated as the same resource.
 
