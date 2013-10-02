@@ -8,7 +8,7 @@ These two URLs are technically two different pages to a Search engine. This occu
 
 To prevent Google or other search engines from thinking of them as two different URLs, you can add a canonical header to your HTML markup to tell the search engine what the URL is.
 
-@Html.CanonicalUrl()
+`@Html.CanonicalUrl()`
 
 This would output a URL like:
 
