@@ -12,7 +12,7 @@ To prevent Google or other search engines from thinking of them as two different
 ```html
 <head>
   @Html.CanonicalUrl()
-</html>
+</head>
 ```
 
 This would output a URL like:
