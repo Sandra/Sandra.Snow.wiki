@@ -9,13 +9,19 @@ These two URLs are technically two different pages to a Search engine. This occu
 
 To prevent Google or other search engines from thinking of them as two different URLs, you can add a canonical header to your HTML markup to tell the search engine what the URL is.
 
-`@Html.CanonicalUrl()`
+```html
+<head>
+  @Html.CanonicalUrl()
+</html>
+```
 
 This would output a URL like:
 
 ```html
-<link rel="canonical" 
-      href="http://www.philliphaydon.com/2013/09/instant-nancy-web-development-book-review/" />
+<head>
+  <link rel="canonical" 
+        href="http://www.philliphaydon.com/2013/09/instant-nancy-web-development-book-review/" />
+</html>
 ```
 
 This will mean the `index.html` and the default document url will be treated as the same resource.
