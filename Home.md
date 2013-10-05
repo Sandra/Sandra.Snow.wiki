@@ -2,12 +2,12 @@ Welcome to the Sandra.Snow wiki!
 
 Please use the Sidebar to get started and take a look at the SnowSite directory in the repo as a guide on how to setup your blog.
 
-## Change Log
+### Change Log
 
-### 1.0.1
+##### 1.0.1
  - Fixed `CustomMarkdownViewEngine` to not attempt to process Razor syntax (fixes @ in Markdown)
 
-### 1.0.0
+##### 1.0.0
  - Initial 1.0 Release... Enjoy!
 
 ## Blogs using Sandra.Snow
