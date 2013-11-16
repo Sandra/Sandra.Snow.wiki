@@ -7,6 +7,7 @@
   - [[Author|Author Support]]
   - [[Email|Author Support]]
   - [[Metadescription]]
+  - [[Published]]
  - [[Description or Excerpt]]
 
 ### Snow.config
