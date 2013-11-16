@@ -6,7 +6,7 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ##### 1.2.0
  - Better error handling (thanks @TheCodeJunkie)
- - Support for Drafts via [Published] attribute
+ - Support for Drafts via [[Published]] attribute
  - RSS feeds updated to use absolute URLs instead of relative (fixes images not showing)
  - Some minor bug fixes
 
