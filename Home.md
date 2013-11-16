@@ -4,6 +4,12 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
+##### 1.2.0
+ - Better error handling (thanks @TheCodeJunkie)
+ - Support for Drafts via [Published] attribute
+ - RSS feeds updated to use absolute URLs instead of relative (fixes images not showing)
+ - Some minor bug fixes
+
 ##### 1.0.1
  - Fixed `CustomMarkdownViewEngine` to not attempt to process Razor syntax (fixes @ in Markdown)
 
