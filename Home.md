@@ -7,6 +7,9 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 ##### 1.3.0
  - Support for `AllCategories` on the base view model (thanks [@ritasker][0])
 
+**Breaking Changes**
+Now that we have `AllCategories` defined on the base view model, category pages will now need to iterate over `AllCategories` rather than `Categories`
+
 ##### 1.2.0
  - Better error handling (thanks [@TheCodeJunkie][1])
  - Support for Drafts via [[Published]] attribute
