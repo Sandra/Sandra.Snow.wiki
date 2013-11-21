@@ -4,8 +4,11 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
+##### 1.3.0
+ - Support for `AllCategories` on the base view model (thanks [@ritasker][0])
+
 ##### 1.2.0
- - Better error handling (thanks @TheCodeJunkie)
+ - Better error handling (thanks [@TheCodeJunkie][1])
  - Support for Drafts via [[Published]] attribute
  - RSS feeds updated to use absolute URLs instead of relative (fixes images not showing)
  - Some minor bug fixes
@@ -23,3 +26,7 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - [thecodejunkie.com](http://thecodejunkie.com/)
  - [blog.owenrumney.co.uk](http://blog.owenrumney.co.uk/)
  - [www.macsentom.co.uk](http://www.macsentom.co.uk/)
+
+
+[0]: https://twitter.com/ritasker
+[1]: https://twitter.com/thecodejunkie
