@@ -10,18 +10,22 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 **Breaking Changes**
 Now that we have `AllCategories` defined on the base view model, category pages will now need to iterate over `AllCategories` rather than `Categories`
 
+***
 ##### 1.2.0
  - Better error handling (thanks [@TheCodeJunkie][1])
  - Support for Drafts via [[Published]] attribute
  - RSS feeds updated to use absolute URLs instead of relative (fixes images not showing)
  - Some minor bug fixes
 
+***
 ##### 1.0.1
  - Fixed `CustomMarkdownViewEngine` to not attempt to process Razor syntax (fixes @ in Markdown)
 
+***
 ##### 1.0.0
  - Initial 1.0 Release... Enjoy!
 
+***
 ## Blogs using Sandra.Snow
 
  - [philliphaydon.com](http://www.philliphaydon.com)
