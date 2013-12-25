@@ -13,6 +13,7 @@ Now that assemblies are merged, you will need to remove all the `.dll` files exc
 
 The `_compiler` file should now only contain `Snow.exe` and `Nancy.ViewEngines.Razor.dll` :)
 
+***
 ##### 1.3.0
  - Support for `AllCategories` on the base view model (thanks [@ritasker][0])
 
