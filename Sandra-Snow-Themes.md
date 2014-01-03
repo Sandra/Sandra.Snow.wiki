@@ -1,6 +1,3 @@
-Sandra Snow Themes
-==================
-
 Switching Themes
 ----------------
 
