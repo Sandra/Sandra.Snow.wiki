@@ -1,17 +1,17 @@
-Switching Themes
-----------------
+### Switching Themes
 
-What is Razor
--------------
 
-About Sandra Snow Themes
-------------------------
+### What is Razor
 
-File Structure of Sandra Snow Themes
-------------------------------------
 
-Creating Your Own Theme
------------------------
+### About Sandra Snow Themes
 
-Troubleshooting Themes
-----------------------
+
+### File Structure of Sandra Snow Themes
+
+
+### Creating Your Own Theme
+
+
+### Troubleshooting Themes
+
