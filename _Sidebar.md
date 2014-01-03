@@ -15,7 +15,7 @@
   - [[Site Url]]
   - [[Posts]]
   - [[Layouts]]
-  - [[Theme]]
+  - [[Sandra Snow Themes]]
   - [[Output]]
   - [[Url Format]]
   - [[Copy Directories]]
