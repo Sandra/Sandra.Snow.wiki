@@ -15,6 +15,7 @@
   - [[Site Url]]
   - [[Posts]]
   - [[Layouts]]
+  - [[Theme]]
   - [[Output]]
   - [[Url Format]]
   - [[Copy Directories]]
