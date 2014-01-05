@@ -25,6 +25,7 @@
   - [[RSS]]
   - [[Sitemap]]
   - [[Blog Title]]
+  - [[PageSize]]
 
 ### Settings
  - [[Author Support]]
