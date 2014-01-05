@@ -103,6 +103,3 @@ Currently these are:
 - Published - _the published state of a post_ (see [[Published]] for more details)
 
 Each of these properties can be output by using the standard Razor expression, e.g. `@Model.Title`.
-
-### Troubleshooting Themes
-
