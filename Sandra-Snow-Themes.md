@@ -56,7 +56,66 @@ This is the template for a single post, which also uses `default.cshtml`.
 The post template uses the `@Model` accessor to output the details of the post.
 
 ### Creating Your Own Theme
+Create your own theme by either copying the default theme, or adding a new folder to the `themes` directory with the new name of your theme, i.e. my-awesome-sandra-theme (names should contain letters, number and hyphens only). Then add a new folder `_layouts`, and two empty files, `/_layouts/post.cshtml` and `index.cshtml`.
 
+Congratulations, you have just created your first Sandra Snow theme.
+
+##### The post list
+`index.cshtml` gets passed an object called `ContentViewModel` which can be used with a `@foreach` helper to output each post. E.g.
+
+		@foreach(var postPaged in Model.PostsPaged) {
+			// here we are within the context of a single post
+			// whatever you put here gets run for each post in Model.PostsPaged
+		}
+
+###### Pagination
+
+		@if (Model.HasPreviousPage) {
+			if (Model.PreviousPage == 1) {
+				// this would be a link to the homepage
+			}
+			else {
+				// this would be a link to the previous page
+			}
+		}
+		@if (Model.HasNextPage) {
+			// this would be a link to the next page
+		}
+
+##### Outputting individual posts
+Once you're in the context of a single post, either when looping through the posts list on the homepage or inside `post.cshtml` you access to the properties of a post.
+
+Currently these are:
+
+- Title - _post title_
+- Url - _the relative URL for a post_
+- Content - _post HTML_
+- Date - _date post was published_
+- Author - _post author_
+- ContentExcerpt - _an excerpt of the full post that should be displayed on the homepage_
+- Series - _a post that is part of a series of posts_ (see below for more details)
+- Categories - _the tags of the post_
+- Published - _the published state of a post_ (see below for more details)
+
+Each of these properties can be output by using the standard Razoe expression, e.g. `@Model.Title`.
+
+###### Series
+When inside the context of a single post, the following series data is available:
+
+- `Series.Name` - the name of the series
+- `Series.Current` - the current part of the series being displayed
+- `Series.Parts` - the other posts that are `Part` of the series
+- Each `Part` has the following data available:
+	- `Name` - the name of the post
+	- `Url` - the relative URL for the part
+
+###### Published
+The `Published` property of a post determines where, and if, a post is to be displayed on the homepage.
+
+Currently there are 3 states of published, and these are:
+- True - _the post will be displayed on the homepage_
+- Private - _the post will not be displayed on the homepage_
+- Draft - _the post will not be displayed on the homepage, but if the optional `drafts.cshtml` page template is being used, the post will show up on this page_
 
 ### Troubleshooting Themes
 
