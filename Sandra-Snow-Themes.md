@@ -10,9 +10,6 @@ Sandra Snow uses the Nancy Razor View Engine to give you the opportunity to writ
 
 More information can be found [[here|https://github.com/NancyFx/Nancy/wiki/Razor-View-Engine]]
 
-### About Sandra Snow Themes
-
-
 ### File Structure of Sandra Snow Themes
 The recommended file structure is:
 	
