@@ -92,30 +92,12 @@ Currently these are:
 - Content - _post HTML_
 - Date - _date post was published_
 - Author - _post author_
-- ContentExcerpt - _an excerpt of the full post that should be displayed on the homepage_
-- Series - _a post that is part of a series of posts_ (see below for more details)
+- ContentExcerpt - _an excerpt of the full post that should be displayed on the homepage_ (see [[Description or Excerpt|Description-or-Excerpt]] for more details)
+- Series - _a post that is part of a series of posts_ (see [[Series]] for more details)
 - Categories - _the tags of the post_
-- Published - _the published state of a post_ (see below for more details)
+- Published - _the published state of a post_ (see [[Published]] for more details)
 
 Each of these properties can be output by using the standard Razor expression, e.g. `@Model.Title`.
-
-###### Series
-When inside the context of a single post, the following series data is available:
-
-- `Series.Name` - the name of the series
-- `Series.Current` - the current part of the series being displayed
-- `Series.Parts` - the other posts that are `Part` of the series
-- Each `Part` has the following data available:
-	- `Name` - the name of the post
-	- `Url` - the relative URL for the part
-
-###### Published
-The `Published` property of a post determines where, and if, a post is to be displayed on the homepage.
-
-Currently there are 3 states of published, and these are:
-- True - _the post will be displayed on the homepage_
-- Private - _the post will not be displayed on the homepage_
-- Draft - _the post will not be displayed on the homepage, but if the optional `drafts.cshtml` page template is being used, the post will show up on this page_
 
 ### Troubleshooting Themes
 
