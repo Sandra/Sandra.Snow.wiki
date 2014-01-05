@@ -48,12 +48,20 @@ at the top of the template to specify that they should use the default template,
 ##### index.cshtml
 This is the homepage template, and uses `default.cshtml`. The homepage gets a paged list of posts that should be displayed, and `index.cshtml` defines how each post should be displayed.
 
-The template uses a `@foreach` helper to output the list of posts. This is followed by _previous_ and _next_ buttons to allow you to go to the previous and next pages (if more than 1 page of posts exists. Currently Sandra Snow displays 10 posts per page) using `@Model.HasPreviousPage` and `@Model.HasNextPage` helpers to determine which button to show.
+The template uses the Razor expression 
+
+`@inherits Nancy.ViewEngines.Razor.NancyRazorViewBase<Snow.ViewModels.ContentViewModel>`
+
+to define it's model and a `@foreach` helper to output the list of posts. This is followed by _previous_ and _next_ buttons to allow you to go to the previous and next pages (if more than 1 page of posts exists. Currently Sandra Snow displays 10 posts per page) using `@Model.HasPreviousPage` and `@Model.HasNextPage` helpers to determine which button to show.
 
 ##### /_layouts/post.cshtml
 This is the template for a single post, which also uses `default.cshtml`.
 
-The post template uses the `@Model` accessor to output the details of the post.
+The post template defines it's model by the Razor expression 
+
+`@inherits Nancy.ViewEngines.Razor.NancyRazorViewBase<Snow.ViewModels.PostViewModel>` 
+
+and uses the `@Model` accessor to output the details of the post.
 
 ### Creating Your Own Theme
 Create your own theme by either copying the default theme, or adding a new folder to the `themes` directory with the new name of your theme, i.e. my-awesome-sandra-theme (names should contain letters, number and hyphens only). Then add a new folder `_layouts`, and two empty files, `/_layouts/post.cshtml` and `index.cshtml`.
