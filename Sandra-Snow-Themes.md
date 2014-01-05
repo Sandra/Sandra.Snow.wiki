@@ -97,7 +97,7 @@ Currently these are:
 - Categories - _the tags of the post_
 - Published - _the published state of a post_ (see below for more details)
 
-Each of these properties can be output by using the standard Razoe expression, e.g. `@Model.Title`.
+Each of these properties can be output by using the standard Razor expression, e.g. `@Model.Title`.
 
 ###### Series
 When inside the context of a single post, the following series data is available:
