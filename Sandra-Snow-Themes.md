@@ -45,6 +45,16 @@ Page templates then have:
 
 at the top of the template to specify that they should use the default template, and that their content should be placed into the place in `default.cshtml` where `@RenderBody` is defined.
 
+##### index.cshtml
+This is the homepage template, and uses `default.cshtml`. The homepage gets a paged list of posts that should be displayed, and `index.cshtml` defines how each post should be displayed.
+
+The template uses a `@foreach` helper to output the list of posts. This is followed by _previous_ and _next_ buttons to allow you to go to the previous and next pages (if more than 1 page of posts exists. Currently Sandra Snow displays 10 posts per page) using `@Model.HasPreviousPage` and `@Model.HasNextPage` helpers to determine which button to show.
+
+##### /_layouts/post.cshtml
+This is the template for a single post, which also uses `default.cshtml`.
+
+The post template uses the `@Model` accessor to output the details of the post.
+
 ### Creating Your Own Theme
 
 
