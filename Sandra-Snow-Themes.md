@@ -19,7 +19,7 @@ The recommended file structure is:
 	.
 	|-- /_layouts
 		|-- default.cshtml
-		|-- post.cshtml **[required]**
+		|-- post.cshtml [required]
 	|-- /images
 	|-- /javascripts
 	|--/ stylesheets
@@ -28,7 +28,7 @@ The recommended file structure is:
 	|-- categories.cshtml
 	|-- category.cshtml
 	|-- drafts.cshtml
-	|-- index.cshtml **[required]**
+	|-- index.cshtml [required]
 
 `/_layouts/post.cshtml` and `index.cshtml` are currently the only files that are required. 
 
