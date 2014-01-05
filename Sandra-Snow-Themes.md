@@ -58,7 +58,7 @@ The post template uses the `@Model` accessor to output the details of the post.
 ### Creating Your Own Theme
 Create your own theme by either copying the default theme, or adding a new folder to the `themes` directory with the new name of your theme, i.e. my-awesome-sandra-theme (names should contain letters, number and hyphens only). Then add a new folder `_layouts`, and two empty files, `/_layouts/post.cshtml` and `index.cshtml`.
 
-Congratulations, you have just created your first Sandra Snow theme.
+Congratulations, you have just created your first Sandra Snow theme. It won't do anything, but it's a valid theme none the less.
 
 ##### The post list
 `index.cshtml` gets passed an object called `ContentViewModel` which can be used with a `@foreach` helper to output each post. E.g.
