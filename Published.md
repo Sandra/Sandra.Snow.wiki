@@ -19,4 +19,4 @@ published: draft
 
 Files will go to draft folder. 
 
-For further reference check out [Philip's blog](http://www.philliphaydon.com/2013/11/snow-gets-drafts/)
+For further reference check out [Phillip's blog](http://www.philliphaydon.com/2013/11/snow-gets-drafts/)
