@@ -16,6 +16,7 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - New Universal analytics Extension Method (new Google Analytics crap)
  - New Page Size config option (dictates the # of items on paging)
 
+***
 ##### 1.4.0
  - New `server=true` config setting, allows you to run a test server!
  - Merging of most assemblies, now requires .exe and 1 .dll
