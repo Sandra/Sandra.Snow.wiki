@@ -4,6 +4,18 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
+##### 1.5.0 - To be released...
+ - New SnowByte theme (default)
+ - Old theme still available
+ - Merging of assemblies now has 3 dll's :( but should be runable on Mono now (paths to be fixed)
+ - Absolute URLs in RSS
+ - Absolute URLs in Atom
+ - New Atom processor
+ - Allow extensions on post URLs
+ - Allow copy directory to root (using . as the path)
+ - New Universal analytics Extension Method (new Google Analytics crap)
+ - New Page Size config option (dictates the # of items on paging)
+
 ##### 1.4.0
  - New `server=true` config setting, allows you to run a test server!
  - Merging of most assemblies, now requires .exe and 1 .dll
