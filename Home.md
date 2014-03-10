@@ -17,9 +17,9 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - New Page Size config option (dictates the # of items on paging)
 
 ***
-
 ##### 1.5.0
  - Minor bug fixes to stop the .exe crashing
+
 ***
 ##### 1.4.0
  - New `server=true` config setting, allows you to run a test server!
