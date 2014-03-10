@@ -4,9 +4,9 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
-##### 1.5.0 - To be released...
- - New SnowByte theme (default)
- - Old theme still available
+##### 1.6.0
+ - New SnowByte theme (snowbyte) Template uses this by default
+ - Old theme still available (default) uses my blog skin
  - Merging of assemblies now has 3 dll's :( but should be runable on Mono now (paths to be fixed)
  - Absolute URLs in RSS
  - Absolute URLs in Atom
@@ -16,6 +16,10 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - New Universal analytics Extension Method (new Google Analytics crap)
  - New Page Size config option (dictates the # of items on paging)
 
+***
+
+##### 1.5.0
+ - Minor bug fixes to stop the .exe crashing
 ***
 ##### 1.4.0
  - New `server=true` config setting, allows you to run a test server!
