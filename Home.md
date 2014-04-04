@@ -66,6 +66,7 @@ Now that we have `AllCategories` defined on the base view model, category pages 
  - [ashutoshraina.github.io](http://ashutoshraina.github.io/)
  - [kunjan.in](http://kunjan.in)
  - [temporalcohesion.co.uk](http://www.temporalcohesion.co.uk)
+ - [michael-whelan.net](http://www.michael-whelan.net/)
 
 [0]: https://twitter.com/ritasker
 [1]: https://twitter.com/thecodejunkie
