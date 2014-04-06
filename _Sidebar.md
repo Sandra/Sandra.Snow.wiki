@@ -8,6 +8,7 @@
   - [[Email|Author Support]]
   - [[Metadescription]]
   - [[Published]]
+  - [[Dynamic-Properties]]
  - [[Description or Excerpt]]
 
 ### Snow.config
