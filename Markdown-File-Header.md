@@ -27,3 +27,5 @@ Currently this is the list of available properties:
  1. [[Author|Author Support]]
  1. [[Email|Author Support]]
  1. [[Metadescription]]
+ 1. [[Published]]
+ 1. [[Dynamic-Properties]]
