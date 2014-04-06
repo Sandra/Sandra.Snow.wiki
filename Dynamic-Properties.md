@@ -2,7 +2,7 @@
 
 All non-specified properties defined in the header become `dynamic` properties, this allows you to add what ever your little heart desires to the `Post Header`
 
-For example:
+### Example:
 
 ```
 ---
