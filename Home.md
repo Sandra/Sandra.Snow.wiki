@@ -1,6 +1,16 @@
 Welcome to the Sandra.Snow wiki!
 
+![][2]
+
+Special thanks to [Tyrone Rieschiek][3] for designing the Snow Logo! And a special thanks to [Henrik Andersson][4] for designing the Snow Byte theme. You guys are awesome <3 
+
+And thanks to all those who have [contributed][5], love you guys also!
+
 **Checkout these [[Blogs using Snow]]**
+
+
+----------
+
 
 Please use the Sidebar to get started and take a look at the SnowSite directory in the repo as a guide on how to setup your blog.
 
@@ -58,3 +68,7 @@ Now that we have `AllCategories` defined on the base view model, category pages 
 
 [0]: https://twitter.com/ritasker
 [1]: https://twitter.com/thecodejunkie
+[2]: images/snow.png
+[3]: https://twitter.com/Inkventive
+[4]: https://twitter.com/ahandersson
+[5]: https://github.com/Sandra/Sandra.Snow/graphs/contributors
