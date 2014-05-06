@@ -23,6 +23,10 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - URL Formats that end in .html (see [issue](https://github.com/Sandra/Sandra.Snow/pull/105) - thanks George Hahn)
  - Updated all references
 
+
+----------
+
+
 ##### 1.6.0
  - New SnowByte theme (snowbyte) Template uses this by default
  - Old theme still available (default) uses my blog skin
