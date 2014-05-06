@@ -1,5 +1,7 @@
 Welcome to the Sandra.Snow wiki!
 
+Checkout these [[Blogs using Snow]]
+
 Please use the Sidebar to get started and take a look at the SnowSite directory in the repo as a guide on how to setup your blog.
 
 ### Change Log
