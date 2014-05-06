@@ -53,20 +53,6 @@ Now that we have `AllCategories` defined on the base view model, category pages 
  - Initial 1.0 Release... Enjoy!
 
 ***
-## Blogs using Sandra.Snow
-
- - [philliphaydon.com](http://www.philliphaydon.com)
- - [blog.jonathanchannon.com](http://blog.jonathanchannon.com/)
- - [thecodejunkie.com](http://thecodejunkie.com/)
- - [blog.owenrumney.co.uk](http://blog.owenrumney.co.uk/)
- - [macsdickinson.com](http://macsdickinson.com/)
- - [richardtasker.co.uk](http://richardtasker.co.uk/)
- - [mattscode.com](http://mattscode.com/)
- - [devuxer.com](http://www.devuxer.com/)
- - [ashutoshraina.github.io](http://ashutoshraina.github.io/)
- - [kunjan.in](http://kunjan.in)
- - [temporalcohesion.co.uk](http://www.temporalcohesion.co.uk)
- - [michael-whelan.net](http://www.michael-whelan.net/)
 
 [0]: https://twitter.com/ritasker
 [1]: https://twitter.com/thecodejunkie
