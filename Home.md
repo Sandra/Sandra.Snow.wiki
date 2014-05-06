@@ -16,6 +16,13 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
+##### 1.7.0 ([download zip][6])
+ - Order posts by exact date ([link](https://github.com/Sandra/Sandra.Snow/pull/114) - thanks Erfan Noury)
+ - Do not show posts in the future ([link](https://github.com/Sandra/Sandra.Snow/pull/113) - thanks Johan Nilsson)
+ - New excerpt feature (Excerpt Block) (see [issue](https://github.com/Sandra/Sandra.Snow/issues/108#issuecomment-40181955) - wiki updates to come)
+ - URL Formats that end in .html (see [issue](https://github.com/Sandra/Sandra.Snow/pull/105) - thanks George Hahn)
+ - Updated all references
+
 ##### 1.6.0
  - New SnowByte theme (snowbyte) Template uses this by default
  - Old theme still available (default) uses my blog skin
@@ -72,3 +79,4 @@ Now that we have `AllCategories` defined on the base view model, category pages 
 [3]: https://twitter.com/Inkventive
 [4]: https://twitter.com/ahandersson
 [5]: https://github.com/Sandra/Sandra.Snow/graphs/contributors
+[6]: /Sandra/Sandra.Snow/wiki/zips/Snow-1.7.0.zip
