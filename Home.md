@@ -68,7 +68,7 @@ Now that we have `AllCategories` defined on the base view model, category pages 
 
 [0]: https://twitter.com/ritasker
 [1]: https://twitter.com/thecodejunkie
-[2]: images/snow.png
+[2]: /Sandra/Sandra.Snow/wiki/images/snow.png
 [3]: https://twitter.com/Inkventive
 [4]: https://twitter.com/ahandersson
 [5]: https://github.com/Sandra/Sandra.Snow/graphs/contributors
