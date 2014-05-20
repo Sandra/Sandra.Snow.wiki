@@ -10,3 +10,4 @@
  - [kunjan.in](http://kunjan.in)
  - [temporalcohesion.co.uk](http://www.temporalcohesion.co.uk)
  - [michael-whelan.net](http://www.michael-whelan.net/)
+ - [blog.filipekberg.se](http://blog.filipekberg.se)
