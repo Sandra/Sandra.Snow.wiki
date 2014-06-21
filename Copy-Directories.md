@@ -25,3 +25,11 @@ Given the same examples in a sub directory, we can update the paths like so:
   "Snow/stylesheets => css"
 ]
 ```
+
+To copy files into the root directory, use `.` as a target
+
+```json
+"copyDirectories": [
+  "directoryName => ."
+]
+```
