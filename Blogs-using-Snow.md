@@ -12,3 +12,4 @@
  - [michael-whelan.net](http://www.michael-whelan.net/)
  - [blog.filipekberg.se](http://blog.filipekberg.se)
  - [bojanv91.github.io](http://bojanv91.github.io/)
+ - [frontendplay.com](http://frontendplay.com)
