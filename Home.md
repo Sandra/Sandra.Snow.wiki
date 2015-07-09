@@ -16,6 +16,12 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
 
 ### Change Log
 
+##### 1.8.1 ([download zip][8])
+
+ - Fixed RSS to only render published posts (was publishing all for some reason)
+
+----------
+
 ##### 1.8.0 ([download zip][7])
  - Added all Posts / Drafts to BaseViewModel so they are accessable anywhere ([link](https://github.com/Sandra/Sandra.Snow/issues/122))
  - Allow posts to be stored in sub directories ([link](https://github.com/Sandra/Sandra.Snow/pull/120) - thanks Stuart Grassie)
@@ -23,10 +29,8 @@ Please use the Sidebar to get started and take a look at the SnowSite directory 
  - Fixed pathing issue on nix ([link](https://github.com/Sandra/Sandra.Snow/pull/118) - thanks blaircamp)
  - Fixed ordering of categories ([link](https://github.com/Sandra/Sandra.Snow/pull/116) - thanks Johan Nilsson)
  - Made categories case insensitive ([link](https://github.com/Sandra/Sandra.Snow/pull/115) - thanks Johan Nilsson (again :smile:))
-
-
-----------
-
+ 
+***
 ##### 1.7.0 ([download zip][6])
  - Order posts by exact date ([link](https://github.com/Sandra/Sandra.Snow/pull/114) - thanks Erfan Noury)
  - Do not show posts in the future ([link](https://github.com/Sandra/Sandra.Snow/pull/113) - thanks Johan Nilsson)
@@ -93,3 +97,4 @@ Now that we have `AllCategories` defined on the base view model, category pages 
 [5]: https://github.com/Sandra/Sandra.Snow/graphs/contributors
 [6]: /Sandra/Sandra.Snow/wiki/zips/Snow-1.7.0.zip
 [7]: /Sandra/Sandra.Snow/wiki/zips/Snow-1.8.0.zip
+[8]: /Sandra/Sandra.Snow/wiki/zips/Snow-1.8.1.zip
