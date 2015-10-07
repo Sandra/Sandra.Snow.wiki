@@ -2,7 +2,7 @@ Welcome to the Sandra.Snow wiki!
 
 ![][2]
 
-Special thanks to [Tyrone Rieschiek][3] and [[Nicolas Gates](http://www.mongnr.fr)] for designing the Snow Logo! And a special thanks to [Henrik Andersson][4] for designing the Snow Byte theme. You guys are awesome <3 
+Special thanks to [Tyrone Rieschiek][3] and [Nicolas Gates(http://www.mongnr.fr)] for designing the Snow Logo! And a special thanks to [Henrik Andersson][4] for designing the Snow Byte theme. You guys are awesome <3 
 
 And thanks to all those who have [contributed][5], love you guys also!
 
